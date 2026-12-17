@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Download, Mail, MapPin } from "lucide-react";
+import { ArrowRight, Mail, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PROFILE } from "@/data/portfolio";
 
@@ -79,11 +79,6 @@ export const Hero = () => {
           >
             View Projects
             <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-          </Button>
-          <Button asChild size="lg" variant="outline" className="rounded-md gap-2 hover:-translate-y-0.5 transition-transform" data-testid="hero-download-cv">
-            <a href="/cv-srikan-dewasumithra.pdf" target="_blank" rel="noopener noreferrer">
-              <Download className="h-4 w-4" /> Download CV
-            </a>
           </Button>
           <Button
             size="lg"

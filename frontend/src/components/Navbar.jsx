@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
-import { Menu, X, Moon, Sun, Download } from "lucide-react";
+import { Menu, X, Moon, Sun } from "lucide-react";
 import { useTheme } from "@/components/ThemeProvider";
 import { Button } from "@/components/ui/button";
 
@@ -86,11 +86,7 @@ export const Navbar = () => {
           >
             {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
-          <Button asChild size="sm" className="rounded-md gap-2 hidden sm:inline-flex" data-testid="nav-download-cv">
-            <a href="/cv-srikan-dewasumithra.pdf" target="_blank" rel="noopener noreferrer">
-              <Download className="h-4 w-4" /> CV
-            </a>
-          </Button>
+          
           <button
             onClick={() => setOpen((o) => !o)}
             className="lg:hidden h-9 w-9 grid place-items-center rounded-md border border-border"
