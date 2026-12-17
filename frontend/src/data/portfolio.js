@@ -5,7 +5,7 @@ export const PROFILE = {
   shortName: "Srikan Dewasumithra",
   role: "Civil Engineer | Construction Management | Project Delivery",
   tagline:
-    "Master of Construction Management candidate at AUT with 10+ years of international experience delivering civil infrastructure, luxury resorts, ports and hydropower projects across Asia and Africa. Passionate about sustainable construction, seismic-resilient timber structures and digital project delivery.",
+      "Master of Construction Management graduate from Auckland University of Technology (AUT), awarded First Class honours, with over 10 years of international experience delivering civil infrastructure, luxury resorts, ports and hydropower projects across Asia and Africa. Passionate about sustainable construction, seismic-resilient timber structures and effective project delivery.",
   location: "Auckland, New Zealand",
   email: "msdushmantha.d@gmail.com",
   phone: "+64 290 258 9090",
@@ -19,24 +19,26 @@ export const PROFILE = {
 
 export const ABOUT = {
   intro:
-    "Chartered Civil Engineer with over 10 years of international construction experience delivering infrastructure and resort development projects across Asia and Africa. Currently pursuing a Master of Construction Management at Auckland University of Technology (AUT), and a student member of Engineering New Zealand (ENZ) and the New Zealand Society for Earthquake Engineering (NZSEE).",
+    "Chartered Civil Engineer and Master of Construction Management graduate from Auckland University of Technology (AUT), awarded First Class honours, with over 10 years of international construction experience delivering infrastructure, luxury resorts, ports and hydropower projects.",
   points: [
     "Over 10 years of international construction experience across Asia and Africa.",
-    "Chartered Engineer (IESL) and Chartered Professional Manager (MCPM).",
-    "Currently studying a Master of Construction Management at AUT (expected Dec 2026).",
-    "Hands-on delivery in the Maldives, Kenya, Uganda and Myanmar — from luxury resorts to ports and hydropower.",
+    "Chartered Civil Engineer (IESL) with extensive experience in project delivery and construction management.",
+    "Master of Construction Management graduate from Auckland University of Technology (AUT), awarded First Class honours in 2026.",
+    "Hands-on project delivery in the Maldives, Kenya, Uganda and Myanmar – from luxury resorts to ports and hydropower.",
   ],
   credentials: [
-    "Chartered Engineer — IESL (M-9368)",
-    "Chartered Professional Manager — MCPM (MCPM01368)",
-    "BSc (Hons) Civil Engineering — University of Moratuwa",
-    "Student Member — Engineering NZ & NZSEE",
+    "Master of Construction Management (First Class) – Auckland University of Technology (AUT), New Zealand (2026)",
+    "Chartered Engineer – IESL (M-9368)",
+    "Chartered Professional Manager – MCPM (MCPM01368)",
+    "BSc (Hons) Civil Engineering – University of Moratuwa",
+     "Student Member – Engineering NZ & NZSEE",
   ],
   stats: [
     { label: "Years Experience", value: "10+" },
     { label: "Countries Delivered", value: "4" },
     { label: "Major Projects", value: "5" },
     { label: "Chartered Memberships", value: "2" },
+    { label: "Master's Degree", value: "First Class" },
   ],
 };
 
